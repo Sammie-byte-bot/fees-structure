@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fees Statement Portal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url("https://fonts.googleapis.com");
+      body {
+        font-family: "Arial", sans-serif;
+        color: #333;
+      }
+      .data-table {
+        border-collapse: collapse;
+        width: 100%;
+        border: 1px solid #444;
+      }
+      .data-table th,
+      .data-table td {
+        border: 1px solid #666;
+        padding: 2px 6px;
+        font-size: 12px;
+      }
+      .nav-shadow {
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2);
+      }
+    </style>
+  </head>
+  <body class="bg-white p-4">
+    <!-- Primary Navigation Bar - Scrollable on Mobile -->
+
+    <!-- Admission Section - Stacked for Mobile, Flex for Desktop -->
+
+    <!-- Container for Mobile Padding -->
+    <div class="px-2 sm:px-0">
+      <!-- Primary Navigation Bar - Horizontal Scroll on Mobile -->
+      <div class="flex overflow-x-auto no-scrollbar gap-[2px] mb-2 pb-1">
+        <button
+          class="flex-shrink-0 bg-[#94a3b8] text-white px-5 py-1 text-[13px] font-semibold rounded-t-sm nav-shadow"
+        >
+          Home
+        </button>
+        <button
+          class="flex-shrink-0 bg-[#7db1c4] text-white px-8 py-1 text-[13px] font-semibold rounded-t-sm nav-shadow border-b-2 border-[#5a8ea1]"
+        >
+          Fees
+        </button>
+        <button
+          class="flex-shrink-0 bg-[#94a3b8] text-white px-5 py-1 text-[13px] font-semibold rounded-t-sm nav-shadow"
+        >
+          Timetables
+        </button>
+        <button
+          class="flex-shrink-0 bg-[#94a3b8] text-white px-5 py-1 text-[13px] font-semibold rounded-t-sm nav-shadow"
+        >
+          Course Registration
+        </button>
+        <button
+          class="flex-shrink-0 bg-[#94a3b8] text-white px-5 py-1 text-[13px] font-semibold rounded-t-sm nav-shadow"
+        >
+          Course Evaluation
+        </button>
+        <button
+          class="flex-shrink-0 bg-[#94a3b8] text-white px-5 py-1 text-[13px] font-semibold rounded-t-sm nav-shadow"
+        >
+          Results
+        </button>
+        <button
+          class="flex-shrink-0 bg-[#94a3b8] text-white px-5 py-1 text-[13px] font-semibold rounded-t-sm nav-shadow"
+        >
+          Enquiries
+        </button>
+      </div>
+
+      <!-- Secondary Tab Menu - Swipeable -->
+      <div
+        class="flex overflow-x-auto no-scrollbar gap-5 text-[#2b6cb0] text-[12px] mb-4 border-b border-gray-300 pb-2 ml-1 whitespace-nowrap"
+      >
+        <a href="#" class="hover:underline">• Fees Report</a>
+        <a href="#" class="underline font-semibold">• Detailed Fees Report</a>
+        <a href="#" class="hover:underline">• Pay Fees Online</a>
+      </div>
+
+      <!-- Student Info Header with Grey Background -->
+      <div
+        class="bg-gray-100 border border-gray-200 rounded-lg p-3 mb-4 ml-1 shadow-sm"
+      >
+        <div
+          class="text-[#2b6cb0] font-semibold text-[13px] leading-tight flex flex-col sm:flex-row sm:items-center"
+        >
+          <span>C3/0597/2024 NELIUS NJERI KIAMBATI</span>
+          <span
+            class="text-[11px] sm:text-[13px] text-gray-500 sm:text-[#2b6cb0] sm:ml-4 mt-1 sm:mt-0 uppercase tracking-wide"
+          >
+            (Regular/Integrated)
+          </span>
+        </div>
+      </div>
+
+      <!-- Admission Section - Mobile Optimized Stacking -->
+      <!-- Admission Section -->
+      <div class="flex items-center gap-6 border-y border-gray-200 py-3 mb-4">
+        <div class="relative flex-shrink-0">
+          <div
+            class="bg-red-600 text-white text-[10px] font-black p-2 rounded-full transform -rotate-12 flex items-center justify-center w-11 h-11 border-2 border-white shadow-sm"
+          >
+            NEW
+          </div>
+        </div>
+        <div class="text-[12px] text-[#2b6cb0]">
+          <span class="font-bold text-red-600">First Year Students:->:</span>
+          <a href="#" class="underline ml-2">Download Your Admission Letter</a>
+          <a href="#" class="underline ml-4"
+            >Download Your Higher Education Fund Letter</a
+          >
+          <a href="#" class="underline ml-4">Download Join</a>
+        </div>
+      </div>
+    </div>
+
+    <style>
+      /* Clean scroll for mobile navigation */
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+      .nav-shadow {
+        box-shadow: 0 -1px 3px rgba(0, 0, 0, 0.05);
+      }
+    </style>
+
+    <style>
+      /* Hides scrollbar but allows scrolling for a cleaner look */
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+
+    <!-- Statement Table -->
+
+    <div class="max-w-full overflow-x-auto">
+      <div
+        class="bg-[#e2e8f0] text-center font-semibold text-[13px] py-[2px] border border-[#666] border-b-0"
+      >
+        Detailed Fees Statement
+      </div>
+      <!-- Applied font-semibold for a lighter bold and whitespace-nowrap for mobile layout -->
+      <table class="data-table font-semibold whitespace-nowrap w-full">
+        <!-- 2024/2025 Section -->
+        <tr class="bg-white">
+          <td colspan="7" class="font-semibold italic">
+            Academic Year : 2024/2025
+          </td>
+        </tr>
+        <tr class="bg-white font-semibold text-center">
+          <td class="w-[20%]">Transaction Id</td>
+          <td class="w-[10%]">Date</td>
+          <td class="w-[30%] text-left">Description</td>
+          <td class="w-[10%]">Debits DR</td>
+          <td class="w-[10%]">Credits CR</td>
+          <td class="w-[12%]">Balance</td>
+          <td class="w-[8%]">Cur.Rate</td>
+        </tr>
+        <tr>
+          <td>C3/0597/2024-2024/2025-SEM2</td>
+          <td></td>
+          <td class="text-left">FEES PAYABLE FOR SEM2-HOUSEHOLD</td>
+          <td class="text-right">4,725.10</td>
+          <td class="text-right">17,500</td>
+          <td class="text-right">22,225.10</td>
+          <td>KES=1</td>
+        </tr>
+        <tr>
+          <td>C3/0597/2024-2024/2025-SEM1</td>
+          <td></td>
+          <td class="text-left">FEES PAYABLE FOR SEM1-HOUSEHOLD</td>
+          <td class="text-right">4,725.10</td>
+          <td class="text-right">17,500</td>
+          <td class="text-right">22,225.10</td>
+          <td>KES=1</td>
+        </tr>
+        <tr>
+          <td>2200622691</td>
+          <td>2025-03-26</td>
+          <td class="text-left">FEES PAYMENTS</td>
+          <td class="text-right">0.00</td>
+          <td class="text-right">65,651.40</td>
+          <td class="text-right">-56,201.20</td>
+          <td>KES=1</td>
+        </tr>
+        <tr>
+          <td>2200607301</td>
+          <td>2025-02-26</td>
+          <td class="text-left">FEES PAYMENTS</td>
+          <td class="text-right">0.00</td>
+          <td class="text-right">10,000.00</td>
+          <td class="text-right">-66,201.20</td>
+          <td>KES=1</td>
+        </tr>
+        <tr>
+          <td>2200568322</td>
+          <td>2024-11-26</td>
+          <td class="text-left">FEES PAYMENTS</td>
+          <td class="text-right">0.00</td>
+          <td class="text-right">65,651.40</td>
+          <td class="text-right">-131,852.60</td>
+          <td>KES=1</td>
+        </tr>
+        <tr>
+          <td>2200510724</td>
+          <td>2024-08-21</td>
+          <td class="text-left">FEES PAYMENTS</td>
+          <td class="text-right">0.00</td>
+          <td class="text-right">12,000.00</td>
+          <td class="text-right">-143,852.60</td>
+          <td>KES=1</td>
+        </tr>
+        <tr>
+          <td>2200505851</td>
+          <td>2024-08-19</td>
+          <td class="text-left">FEES PAYMENTS</td>
+          <td class="text-right">0.00</td>
+          <td class="text-right">6,000.00</td>
+          <td class="text-right">-149,852.60</td>
+          <td>KES=1</td>
+        </tr>
+        <tr class="font-semibold">
+          <td colspan="3" class="text-right">Academic Year Totals :</td>
+          <td class="text-right">9,450.20</td>
+          <td class="text-right">160,632.60</td>
+          <td class="text-right">-149,852.60</td>
+          <td></td>
+        </tr>
+        <tr class="bg-gray-50">
+          <td colspan="7" class="font-semibold">
+            Closing Balance : -149,852.60
+          </td>
+        </tr>
+        <!-- 2025/2026 Section -->
+        <tr class="bg-white">
+          <td colspan="7" class="font-semibold italic border-t-2 border-black">
+            Academic Year : 2025/2026
+          </td>
+        </tr>
+        <tr>
+          <td colspan="3" class="text-right font-semibold">Opening Balance</td>
+          <td class="text-right">0.00</td>
+          <td class="text-right">149,852.60</td>
+          <td class="text-right">-149,852.60</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>C3/0597/2024-2025/2026-SEM1</td>
+          <td>2025-08-22</td>
+          <td class="text-left">FEES PAYABLE FOR SEM1-HOUSEHOLD</td>
+          <td class="text-right">3,490.90</td>
+          <td class="text-right">20,000</td>
+          <td class="text-right">-146,361.70</td>
+          <td>KES=1</td>
+        </tr>
+        <tr>
+          <td>2200788719</td>
+          <td>2026-02-12</td>
+          <td class="text-left">FEES PAYMENTS</td>
+          <td class="text-right">0.00</td>
+          <td class="text-right">9,000.00</td>
+          <td class="text-right">-155,361.70</td>
+          <td>KES=1</td>
+        </tr>
+        <tr class="font-semibold">
+          <td colspan="3" class="text-right">Academic Year Totals :</td>
+          <td class="text-right">3,490.90</td>
+          <td class="text-right">158,852.60</td>
+          <td class="text-right">-155,361.70</td>
+          <td></td>
+        </tr>
+        <tr class="font-semibold bg-gray-100">
+          <td colspan="3" class="text-right uppercase">Grand Totals:</td>
+          <td class="text-right">29,400.00</td>
+          <td class="text-right">144,761.70</td>
+          <td class="text-right">-115,361.70</td>
+          <td>KES=1</td>
+        </tr>
+        <tr class="bg-gray-50">
+          <td colspan="7" class="font-semibold">Closing Balance : -168,302</td>
+        </tr>
+      </table>
+    </div>
+
+    <!-- Footer Links -->
+    <div class="mt-10 text-[12px] text-[#2b6cb0] space-y-3 ml-1">
+      <a href="#" class="block hover:underline">About Us</a>
+      <div class="font-bold text-green-700 pt-2 text-[13px]">
+        STUDENTS PAYMENT INSTRUCTIONS
+      </div>
+      <a href="#" class="block underline">E-Citizen Payment</a>
+    </div>
+  </body>
+</html>
